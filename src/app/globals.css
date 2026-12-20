@@ -276,6 +276,14 @@ button:focus-visible {
   gap: clamp(20px, 3vw, 40px);
 }
 
+@media (width > 800px) {
+  #about {
+    position: sticky;
+    top: 24px;
+    align-self: start;
+  }
+}
+
 .section-divider {
   display: flex;
   flex-direction: column;
