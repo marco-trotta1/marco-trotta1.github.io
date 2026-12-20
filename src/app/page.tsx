@@ -151,6 +151,15 @@ export default function Home() {
               </p>
             </article>
             <article className="project">
+              <h3><em>Avalon RL:</em></h3>
+              <p>
+                I’m building Avalon so anyone can train an AI agent on any task
+                they can reliably grade. I’ve worked with startups to turn their
+                workflows into reinforcement learning environments where agents
+                can try different approaches and learn from the results.
+              </p>
+            </article>
+            <article className="project">
               <h3><em>Neural Corrections for Evapotranspiration:</em></h3>
               <p>
                 This was <a href="https://arxiv.org/abs/2609.35314">research</a> I did
