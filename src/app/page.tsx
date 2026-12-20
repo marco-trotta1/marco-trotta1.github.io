@@ -124,10 +124,13 @@ export default function Home() {
           <h2>About me</h2>
           <div className="writing-content">
             <p>
-              I am a current high school senior from Boise, Idaho and the co-founder of{" "}
-              <a href="https://irrigant.xyz/">Irrigant.</a> I enjoy working on forecasting
-              physical systems in space and time, physics-informed ML, and turning
-              predictions into actionable decisions.
+              I am a high school senior from Boise, Idaho and the co-founder of{" "}
+              <a href="https://irrigant.xyz/">Irrigant</a>. I’ll be attending Stanford
+              next year, where I plan to major in CS + Math.
+            </p>
+            <p>
+              I enjoy working on forecasting physical systems in space and time,
+              physics-informed ML, and turning predictions into actionable decisions.
             </p>
             <p>
               I am also obsessed with surfing, skiing, and alpinism/rock climbing.
@@ -164,6 +167,19 @@ export default function Home() {
                 determine optimal prices and market info for buying and selling
                 cattle. Here is an early prototype{" "}
                 <a href="https://highline-omega.vercel.app/">demo</a>.
+              </p>
+            </article>
+            <article className="project">
+              <h3><em>Boise State Research:</em></h3>
+              <p>
+                At Boise State, I did{" "}
+                <a href="https://scholarworks.boisestate.edu/icur/2026/poster_session/239/">
+                  applied NLP research
+                </a>{" "}
+                on how people pitch their projects on Kickstarter and Kiva.
+                I classified 15,901 pitches as emotional or informational. Among
+                for-profit campaigns, the ones that stuck to the facts had more
+                backers on average.
               </p>
             </article>
           </div>
