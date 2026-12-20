@@ -38,9 +38,9 @@ The signature has a small rightward offset on wide screens. On mobile, the title
 The original drawing is stored in `public/signature-wave.png`. The transparent alpha mask is stored in `public/signature-wave-alpha.png`.
 The browser uses the alpha mask to paint the wave with the text color. This keeps the page background clear on mobile Safari.
 The mask stays fixed during theme changes. The wave follows the text color transition without a separate background or blend mode.
-The sections use a centered container with a maximum width of 850 pixels and 24 pixels of side padding.
-About me appears above Things I have built. Both headings align with the text on the left.
-The gap below the OPEN sign and between the sections is 32 pixels. The section gap is 20 pixels on mobile.
+The sections share a centered container with a maximum width of 1080 pixels.
+About me appears to the left of Things I have built. A faint vertical line with the signature wave separates the sections.
+At 800 pixels or less, About me appears above the projects. The divider runs horizontally between the sections.
 The about text and project descriptions are in `src/app/page.tsx`. The project names use italics.
 The body uses a system font at 17 pixels, with a line height of 1.8. The section headings use a font at 20 pixels.
 

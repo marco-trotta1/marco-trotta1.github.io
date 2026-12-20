@@ -272,17 +272,36 @@ button:focus-visible {
 
 .sections {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  width: calc(100% + 48px);
-  max-width: 850px;
-  padding: 0 24px;
-  align-self: center;
-  gap: 32px;
-  margin-top: 0;
+  grid-template-columns: minmax(0, 2fr) auto minmax(0, 3fr);
+  gap: clamp(20px, 3vw, 40px);
 }
 
-.writing-section {
-  min-height: 116px;
+.section-divider {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin: 6px 0 24px;
+}
+
+.section-divider::before,
+.section-divider::after {
+  content: "";
+  width: 1px;
+  flex: 1;
+  background: currentColor;
+  opacity: 0.13;
+}
+
+.section-divider::before {
+  flex: 0 0 11rem;
+}
+
+.section-divider .signature-wave {
+  width: 34px;
+  margin: 0;
+  transform: none;
+  opacity: 0.32;
 }
 
 .writing-section h2 {
@@ -304,6 +323,10 @@ button:focus-visible {
 
 .writing-content p {
   margin: 0 0 18px;
+}
+
+.writing-content > p:last-child {
+  margin-bottom: 0;
 }
 
 .writing-content a {
@@ -337,6 +360,24 @@ button:focus-visible {
   62.2%, 63% { opacity: 0.48; }
 }
 
+@media (max-width: 800px) {
+  .sections {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .section-divider {
+    flex-direction: row;
+    margin: 0;
+  }
+
+  .section-divider::before,
+  .section-divider::after {
+    flex: 1;
+    height: 1px;
+  }
+}
+
 @media (max-width: 620px) {
   .site-shell {
     width: min(100% - 34px, 1080px);
@@ -365,14 +406,8 @@ button:focus-visible {
   }
 
   .sections {
-    width: calc(100% + 34px);
-    gap: 20px;
+    padding: 0 7px;
   }
-
-  .writing-section {
-    min-height: 108px;
-  }
-
 }
 
 @media (prefers-reduced-motion: reduce) {

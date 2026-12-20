@@ -129,14 +129,19 @@ export default function Home() {
               next year, where I plan to major in CS + Math.
             </p>
             <p>
-              I enjoy working on forecasting physical systems in space and time,
-              physics-informed ML, and turning predictions into actionable decisions.
+              Reinforcement learning is what excites me most about AI research.
+              I’m also interested in physics-informed neural networks (PINNs)
+              and high-frequency trading (HFT).
             </p>
             <p>
-              I am also obsessed with surfing, skiing, and alpinism/rock climbing.
+              I’m obsessed with surfing, skiing, alpinism, and rock climbing.
             </p>
           </div>
         </section>
+
+        <div className="section-divider" aria-hidden="true">
+          <span className="signature-wave" />
+        </div>
 
         <section className="writing-section" id="built">
           <h2>Things I have built</h2>
@@ -154,9 +159,9 @@ export default function Home() {
               <h3><em>Avalon RL:</em></h3>
               <p>
                 I’m building Avalon so anyone can train an AI agent on any task
-                they can reliably grade. I’ve worked with startups to turn their
-                workflows into reinforcement learning environments where agents
-                can try different approaches and learn from the results.
+                they can reliably grade. So far, I’ve worked with startups to turn
+                their workflows into reinforcement learning environments where
+                agents can try different approaches and learn from the results.
               </p>
             </article>
             <article className="project">
