@@ -162,6 +162,7 @@ export default function Home() {
                 they can reliably grade. So far, I’ve worked with startups to turn
                 their workflows into reinforcement learning environments where
                 agents can try different approaches and learn from the results.
+                Here’s an <a href="https://avalon-rl.vercel.app/">early finding</a>.
               </p>
             </article>
             <article className="project">
